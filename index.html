@@ -2,45 +2,83 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=NAME
-COURSE AND SECTION
-ABOUT ME
-SKILLS
-CONTACT INFORMATION
-
-
-<section id="about">
-    <h2>About Me</h2>
-    <p>I am a BSIT student who enjoys creating websites and learning new technologies.</p>
-</section>
-
-
-
-<section id="skills">
-    <h2>Skills</h2>
-
-    <ul>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>Git</li>
-    </ul>
-</section>
-
-
-
-
-<section id="contact">
-    <h2>Contact</h2>
-
-    <p>Email: your@email.com</p>
-</section>
-
-
-<p>Facebook: https://facebook.com/yourname</p>
-<p>GitHub: https://github.com/yourusername</p>, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+    <header class="hero">
+        <div class="hero-copy">
+            <span class="eyebrow">Portfolio</span>
+            <h1>BSIT Student & Front-End Developer</h1>
+            <p>I create modern web experiences with polished layouts, responsive design, and clean code.</p>
+        </div>
+    </header>
+
+    <main>
+        <section id="about" class="panel">
+            <div class="section-header">
+                <div>
+                    <p class="eyebrow">About Me</p>
+                    <h2>Professional web development student</h2>
+                </div>
+                <p>I am a BSIT student focused on building user-friendly websites and crafting efficient front-end solutions. I combine technical skills with a thoughtful design mindset to deliver polished digital experiences.</p>
+            </div>
+
+            <div class="about-grid">
+                <article class="card">
+                    <h3>Who I am</h3>
+                    <p>A motivated student with strong communication, detail orientation, and a passion for learning new technologies.</p>
+                </article>
+                <article class="card">
+                    <h3>What I do</h3>
+                    <p>Build clean, responsive web pages with accessible HTML, modern CSS, and structured layouts that scale well on every device.</p>
+                </article>
+                <article class="card">
+                    <h3>Why it matters</h3>
+                    <ul>
+                        <li>Fast, accessible interfaces</li>
+                        <li>Strong visual consistency</li>
+                        <li>Continuous improvement</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section id="skills" class="panel">
+            <div class="section-header">
+                <div>
+                    <p class="eyebrow">Skills</p>
+                    <h2>Technical Skillset</h2>
+                </div>
+                <p>These are the tools and technologies I use most often when building websites and learning new web development concepts.</p>
+            </div>
+
+            <div class="skills-list">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Git</span>
+                <span>Responsive Design</span>
+                <span>Web Accessibility</span>
+            </div>
+        </section>
+
+        <section id="contact" class="panel contact-panel">
+            <div class="section-header">
+                <div>
+                    <p class="eyebrow">Contact</p>
+                    <h2>Get in touch</h2>
+                </div>
+                <p>Feel free to reach out if you'd like to discuss a project, collaboration, or any web development opportunities.</p>
+            </div>
+
+            <div class="contact-details">
+                <a href="mailto:your@email.com">your@email.com</a>
+                <a href="https://facebook.com/yourname" target="_blank" rel="noreferrer">facebook.com/yourname</a>
+                <a href="https://github.com/yourusername" target="_blank" rel="noreferrer">github.com/yourusername</a>
+            </div>
+        </section>
+    </main>
 </body>
 </html>
